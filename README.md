@@ -21,8 +21,6 @@ A full-stack course registration application built with Java, Spring Boot, REST 
 - REST APIs
 - MySQL
 - React.js
-- Vite
-- Axios
 - Maven
 - Git/GitHub
 
